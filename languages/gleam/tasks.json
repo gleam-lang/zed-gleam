@@ -1,5 +1,15 @@
 [
   {
+    "label": "gleam build",
+    "command": "gleam",
+    "args": ["build"]
+  },
+  {
+    "label": "gleam run",
+    "command": "gleam",
+    "args": ["run"]
+  },
+  {
     "label": "gleam test",
     "command": "gleam",
     "args": ["test"]
